@@ -1,6 +1,4 @@
-# Collaboration Rules
-
-## Branches and Commits
+# Branches and Commits
 
 ### Naming Convention
 
