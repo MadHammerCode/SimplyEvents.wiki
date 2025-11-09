@@ -4,6 +4,8 @@
 
 ## Business Account
 
-# Vendor Organization Accounts
+# Event Provider Accounts
 
-## 
+## Organization Account
+
+## Employee Account
