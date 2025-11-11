@@ -9,7 +9,8 @@ https://dev.to/varbsan/a-simplified-convention-for-naming-branches-and-commits-i
 https://dev.to/couchcamote/git-branching-name-convention-cch
 
 > Commit Message Guidelines:  
-https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53
+https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53  
+https://www.conventionalcommits.org/en/v1.0.0/
 
 ***
 
